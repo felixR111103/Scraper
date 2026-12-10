@@ -65,6 +65,12 @@ The following items were identified as recommended improvements rather than publ
 
 **Decision:** The project owner confirmed that the data is being used for educational purposes. Books to Scrape is designed for scraping practice, the source is identified in the README, and responsible-use guidance is included. No change to the stored data was requested.
 
+### 6. Review screenshot metadata
+
+**Finding:** The screenshots added to the README may retain embedded image metadata, including potential geolocation data.
+
+**Decision:** The project owner reviewed this possibility and decided that the metadata can remain. The screenshots show only the project interface, and any potential geolocation data is not considered impactful in the context of this public educational repository.
+
 ## Other checks that passed
 
 - No credential-like values were detected in the currently tracked files.
