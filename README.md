@@ -200,6 +200,10 @@ AI assistance was mainly used for translating ideas I had from basic English int
 
 ```text
 .
+├── assets/
+│   └── screenshots/
+│       ├── bookfinder-book-details.jpeg # Expanded book details preview
+│       └── bookfinder-catalogue.jpeg    # Searchable catalogue preview
 ├── data/
 │   ├── books.json          # Complete generated catalogue
 │   ├── demo_3.json         # Three-record demonstration dataset
