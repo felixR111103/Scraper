@@ -1,5 +1,17 @@
 # Bookfinder — Books to Scrape Project
 
+## Project preview
+
+### Searchable book catalogue
+
+![Bookfinder catalogue with search, filtering, sorting, and book cards](assets/screenshots/bookfinder-catalogue.jpeg)
+
+### Expanded book details
+
+<p align="center">
+  <img src="assets/screenshots/bookfinder-book-details.jpeg" alt="Expanded Bookfinder card showing the scraped details for Salem's Lot" width="430">
+</p>
+
 ## Purpose
 
 Bookfinder is an educational web-scraping and frontend project created for the NOVA SBE AI Fundamentals course. It has two main parts:
